@@ -2,6 +2,8 @@
 
 ## Week 1
 
+Scrum master: Will
+
 ### Progress:
 
 * Refactored the CSS to Tailwind
