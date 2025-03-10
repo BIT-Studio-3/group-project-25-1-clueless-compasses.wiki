@@ -10,3 +10,4 @@ Scrum master: Will
 
 ### Changes for next sprint
 * Splitting up the work between everyone evenly 
+* Make sure you are merging into staging not main!
