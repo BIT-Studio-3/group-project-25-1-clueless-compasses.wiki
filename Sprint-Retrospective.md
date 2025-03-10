@@ -3,7 +3,7 @@
 Scrum master: Will
 
 ### Inspection
-*Happy with the sprint 
+* Happy with the sprint 
 
 ### Wrong Assumptions
 * Some people had too much work while others had maybe not enough
