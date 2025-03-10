@@ -1,5 +1,6 @@
 ## Week 1
 
+Scrum master: Will
 
 ### Inspection
 *Happy with last spring
