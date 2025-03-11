@@ -1,5 +1,12 @@
 # Stand Up Attendance
 
+## Meeting Times
+- **Monday (3:00 pm)**
+- **Tuesday (Online Update)**
+- **Wednesday (Online Update)**
+- **Thursday (2:45 pm - Intro App Dev)**
+- **Friday (10:00 am)**
+
 ## Sprint 1
 | Date   | Hugo | Josh | Will | Zach | Zandar |
 |-------|------|------|------|------|--------|
