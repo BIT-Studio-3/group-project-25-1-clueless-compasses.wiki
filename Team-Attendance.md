@@ -19,7 +19,7 @@
 
 ## Sprint 2
 | Date   | Hugo | Josh | Will | Zach | Zandar |
-|-------|------|------|------|------|--------|
-| 10-Mar | Yes  | Yes  | Yes  |  No  | Yes    |
-| 13-Mar |      |      |      |      |        |
+|--------|------|------|------|------|------- |
+| 10-Mar | Yes  | Yes  | Yes  |  No  |  Yes   |
+| 13-Mar |  Yes | Yes  | No   |Yes   |  Yes   |
 | 14-Mar |      |      |      |      |        |
