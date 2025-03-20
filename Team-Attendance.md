@@ -24,4 +24,12 @@
 | 13-Mar |  Yes | Yes  | No   |Yes   |  Yes   |
 | 14-Mar |                                    |
 | 17-Mar |  No  | Yes  |  No  | Yes  |  Yes   |
+| 20-Mar |  No  | No   |  No  | No   |  No    |
+| 21-Mar | Yes  | Yes  |  No  | Yes  |  Yes   |
+
+## Sprint 3
+
+| 24-Mar | |
+
+
 
