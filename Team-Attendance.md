@@ -30,7 +30,9 @@
 ## Sprint 3
 | Date   | Hugo | Josh | Will | Zach | Zandar |
 |--------|------|------|------|------|------- |
-| 24-Mar |                                    |
+| 24-Mar | Yes  | Yes  |  No  | Yes  |   No   |
+| 27-Mar |                                    |
+
 
 
 
