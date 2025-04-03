@@ -29,3 +29,25 @@ Scrum master: Hugo
 * Implementing another day to have meetings could be once a fortnight on Wednesday or maybe an online call?
 * Adding priorities to tasks 
 
+## Sprint 3
+
+Scrum master: Josh
+
+### Inspection
+* More work should have been merged into main
+* A lot of pull requests are getting dragged next into sprint 4
+* Not many people communicating that they needed things merged 
+* I found it hard to assign to team members work during sprint planning as some members didn't attend 
+
+### Wrong assumptions 
+* Things are just going to get merged
+* The work was poorly spread likely to poor planning
+* Work which wasn't merged / begun some what due to waiting for backend to be implemented
+
+### Changes for next sprint 
+* Better general commutation especially outside of class
+* Better sprint planning
+* People working on backend need to communicate with front end so both on the same page
+
+
+
