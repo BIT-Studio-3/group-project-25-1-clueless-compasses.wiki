@@ -47,3 +47,30 @@ Scrum master: Hugo
 * Good comms
 * Making sure code commenting is happening
 * Trying to add code comments while code is being refactored is hard
+
+## Week 3
+
+Scrum master: Josh
+
+### Progress:
+* Created "Hello World" version of the API
+* Implemented API User Routes and Controllers
+* Implemented auth in API
+* Styling bug fixing
+* Added to nav bar for additional pages (not merged - future sprint)
+* Login page created
+* Removed old attendance spreadsheet
+* Creating incident reporting page (not merged - future sprint)
+* Added incident reporting page to nav (not merged - future sprint)
+* Created hazards page (not merged - future sprint)
+* Worked on the full screen feature (not merged - future sprint)
+
+### User Feedback:
+* Login page looks good, no point to reinvent the wheel
+* Make sure to give user feedback messages human readable
+
+ 
+### General Feedback:
+* Quite a few additional pages added (not common for our code base)
+* Having a API is a big milestone
+
