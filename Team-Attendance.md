@@ -40,14 +40,12 @@
 ## Sprint 4
 | Date   | Hugo | Josh | Will | Zach | Zandar |
 |--------|------|------|------|------|------- |
-| 05-Apr| Yes  | Yes  |  No  | Yes  | No     |
-| 06-Apr| Yes  | Yes  | Yes  |  No  | Yes    |
-| 28-Apr| Yes  | Yes  | Yes  |  No  | Yes    |
-| 31-Apr| Yes  | Yes  | Yes  |  No  | Yes    |
-| 03-Apr| Yes  | Yes  | Yes  | Yes  | Yes    |
-| 04-Apr| Yes  | Yes  | Yes  | Yes  | Yes    |
+| 06-Apr| Yes  | Yes  |  Yes  | Yes  | Yes|
+| 08-Apr| No| No| No |  No | No|
+| 09-Apr| No| No| No|  No | No|
+| 11-Apr| Yes  | Yes  | Yes  |  Yes | Yes    |
 
-
+##HOLIDAY
 
 
 
