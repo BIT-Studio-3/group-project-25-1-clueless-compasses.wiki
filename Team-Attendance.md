@@ -30,13 +30,22 @@
 ## Sprint 3
 | Date   | Hugo | Josh | Will | Zach | Zandar |
 |--------|------|------|------|------|------- |
-| 24-Mar | Yes  | Yes  |  No  | Yes  |   No   |
+| 24-Mar | Yes  | Yes  |  No  | Yes  | No     |
 | 27-Mar | Yes  | Yes  | Yes  |  No  | Yes    |
 | 28-Mar | Yes  | Yes  | Yes  |  No  | Yes    |
 | 31-Mar | Yes  | Yes  | Yes  |  No  | Yes    |
 | 03-Apr | Yes  | Yes  | Yes  | Yes  | Yes    |
 | 04-Apr | Yes  | Yes  | Yes  | Yes  | Yes    |
 
+## Sprint 4
+| Date   | Hugo | Josh | Will | Zach | Zandar |
+|--------|------|------|------|------|------- |
+| 05-Apr| Yes  | Yes  |  No  | Yes  | No     |
+| 06-Apr| Yes  | Yes  | Yes  |  No  | Yes    |
+| 28-Apr| Yes  | Yes  | Yes  |  No  | Yes    |
+| 31-Apr| Yes  | Yes  | Yes  |  No  | Yes    |
+| 03-Apr| Yes  | Yes  | Yes  | Yes  | Yes    |
+| 04-Apr| Yes  | Yes  | Yes  | Yes  | Yes    |
 
 
 
