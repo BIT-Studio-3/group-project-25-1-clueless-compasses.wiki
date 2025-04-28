@@ -52,14 +52,15 @@ Scrum master: Josh
 
 ## Sprint 4
 
-Scrum master: Zander
+Scrum master: Zandar
 
 ### Inspection
-
+* Lack of communication because of the holidays
+* Merge issues
 
 ### Wrong assumptions
-
+* Assuming when doing a merge conflict your updated stuff is always right.
 
 ### Changes for next sprint
-
+* Take extra care when fixing merge conflicts. This sprint had some code overwritten that was in use. You must ensure you are only deleting code that needs replacing.
 
