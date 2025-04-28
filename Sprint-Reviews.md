@@ -1,6 +1,6 @@
 #  Sprint Reviews will be documented here:
 
-## Week 1
+## Sprint 1
 
 Scrum master: Will
 
@@ -22,7 +22,7 @@ Scrum master: Will
 * Workload
 
 
-## Week 2
+## Sprint 2
 
 Scrum master: Hugo
 
@@ -48,7 +48,7 @@ Scrum master: Hugo
 * Making sure code commenting is happening
 * Trying to add code comments while code is being refactored is hard
 
-## Week 3
+## Sprint 3
 
 Scrum master: Josh
 
@@ -74,3 +74,26 @@ Scrum master: Josh
 * Quite a few additional pages added (not common for our code base)
 * Having a API is a big milestone
 
+
+
+## Sprint 4
+
+Scrum master: Zander
+
+### Progress:
+* Page selection added
+* CSS conversion to TailWind
+* Incidents page created
+* Metservice iframe reaplcement
+* Refactor traffic cameras
+* Deployed API's to be live
+* Branch naming conventions
+* Logout button
+
+### User feedback:
+N/A
+
+### General Feedback:
+* Be careful with merges! When solving a merge conflict discuss with EVERYONE who has worked on that page. Otherwise, you may delete something that you thought wasn't important when it was. 
+* We could use more communication; we didn't talk much over the break.
+* Home page takes a long time to load - it could use a loading icon to indicate it's still working.
