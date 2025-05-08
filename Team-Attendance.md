@@ -49,10 +49,10 @@
 ## Sprint 5
 | Date   | Hugo | Josh | Will | Zach | Zandar |
 |--------|------|------|------|------|------- |
-| 01-May| Yes  | Yes  |  Yes  | no  | Yes|
+| 01-May |  No  | No   |  No  | No   |  No    |
 | 02-May| Yes| Yes| Yes |  Yes | Yes|
 | 05-May| Yes| Yes| Yes|  Yes | Yes|
-| 08-May|   |   |   |   |     |
-| 09-May |  |   |  |   |     |
+| 08-May |  No  | No   |  No  | No   |  No    |
+| 09-May |  No  | Yes  |  Yes | Yes  |  Yes   |
 
 
