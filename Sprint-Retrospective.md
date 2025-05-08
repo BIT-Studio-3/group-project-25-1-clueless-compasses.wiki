@@ -64,3 +64,20 @@ Scrum master: Zandar
 ### Changes for next sprint
 * Take extra care when fixing merge conflicts. This sprint had some code overwritten that was in use. You must ensure you are only deleting code that needs replacing.
 
+## Sprint 5
+
+Scrum master: Zach
+
+### Inspection
+* Lack of work from some team members
+* We need more sustainable work practices
+* Stand up attendance poor for days we didn't have class 
+
+### Wrong assumptions
+* Some of the tasks were too big to be completed in a single sprint
+
+### Changes for next sprint
+* Making sure team members are assigned a realistic amount of work which can be completed during the sprint
+* Better communication between what's happening and why 
+* Using story points, making sure issues are allocated across team members fairly
+* **Make sure we are communicating out side of class!**
