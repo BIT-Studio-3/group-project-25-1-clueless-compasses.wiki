@@ -97,3 +97,22 @@ N/A
 * Be careful with merges! When solving a merge conflict discuss with EVERYONE who has worked on that page. Otherwise, you may delete something that you thought wasn't important when it was. 
 * We could use more communication; we didn't talk much over the break.
 * Home page takes a long time to load - it could use a loading icon to indicate it's still working.
+
+## Sprint 5
+
+Scrum master: Zach
+
+### Progress:
+* Hamburger Menu is not broken on mobile 
+* Created api routes & controllers for incident damage page
+* Created api routes & controllers for hazards page
+* Started working on attaching a photo on the back end using imgur API
+* Started Working on front end talking to the back end for login
+
+### User feedback:
+N/A
+
+### General Feedback:
+* Very few features implemented
+* Lack of foresight for amount of time required for old low priority issues
+* Deployed API issues for hazards page (localhost API only works)
