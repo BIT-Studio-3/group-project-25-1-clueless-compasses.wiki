@@ -58,7 +58,7 @@
 ## Sprint 6
 | Date   | Hugo | Josh | Will | Zach | Zandar |
 |--------|------|------|------|------|------- |
-| 13-May |  yes  | yes   |  yes  | No   |  Yes|
+| 13-May |  Yes  | Yes   |  Yes  | No   |  Yes|
 | 15-May| Yes| Yes| Yes |  No | Yes|
 | 16-May| Yes| Yes| Yes|  Yes | Yes|
 | 15-May |  No  | No   |  No  | No   |  No    |
