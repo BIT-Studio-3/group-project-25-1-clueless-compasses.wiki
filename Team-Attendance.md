@@ -55,4 +55,13 @@
 | 08-May |  No  | No   |  No  | No   |  No    |
 | 09-May |  No  | Yes  |  Yes | Yes  |  Yes   |
 
+## Sprint 6
+| Date   | Hugo | Josh | Will | Zach | Zandar |
+|--------|------|------|------|------|------- |
+| 13-May |  yes  | yes   |  yes  | No   |  Yes|
+| 15-May| Yes| Yes| Yes |  No | Yes|
+| 16-May| Yes| Yes| Yes|  Yes | Yes|
+| 15-May |  No  | No   |  No  | No   |  No    |
+| 16-May |  No  | Yes  |  Yes | Yes  |  Yes   |
+
 
