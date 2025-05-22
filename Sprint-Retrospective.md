@@ -81,3 +81,20 @@ Scrum master: Zach
 * Better communication between what's happening and why 
 * Using story points, making sure issues are allocated across team members fairly
 * **Make sure we are communicating out side of class!**
+
+## Sprint 6
+
+Scrum master: Hugo
+
+### Inspection
+* 3 team members working on same page with different features lead to a lot of conflicts 
+* Had a scare with deployed site and deployed staging not working on the second last day
+* Could have better communication about when our features were ready to review and work was completed
+* Lack of communication outside of class from some team members, would be great if they kept us in the loop
+
+### Wrong assumptions
+* Nothing to note, great sprint
+
+### Changes for next sprint
+* Communcation outside of class still needs improved
+* If a feature is in the same scope, a single member could work on it to save from some unneeded conflicts
