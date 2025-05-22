@@ -116,3 +116,27 @@ N/A
 * Very few features implemented
 * Lack of foresight for amount of time required for old low priority issues
 * Deployed API issues for hazards page (localhost API only works)
+
+# Sprint 6
+
+Scrum master: Hugo
+
+# Progress:
+* Implemented a working login and logout feature
+* Fixed dark mode bug on new components/pages
+* Added source of information field to incident and hazard reports (only currently on the frontend)
+* Fixed slow loading between pages and implemented a loading symbol for some components
+* Created a component that fetches 5 latest hazards and displays on home page
+* Implemented address lookup on the incident page
+* Fixed bug where hamburger menu displayed when it wasn't necessary (enough space to show links)
+* Seeded an admin user 
+* Fetching to our API now fetches from new .env file in frontend or defaults to localhost if there is no env file present
+* Can now attach and submit photos to incident reports 
+
+### User feedback:
+N/A
+
+### General Feedback:
+* Productive sprint with lots of useful new features added
+* A couple features that were not completed but they are relatively quick tasks that won't impact the next sprint too badly
+* Staging with all features was deployed later than we would have liked
