@@ -65,5 +65,9 @@
 | 22-May |  Yes  | Yes  |  No| No  |  No  |
 | 23-May |  Yes  | Yes|  Yes  | No|  Yes    |
 
-
-
+## Sprint 7
+| Date   | Hugo | Josh | Will | Zach | Zandar |
+|--------|------|------|------|------|------- |
+| 26-May | Yes  | Yes  |  Yes |  No  | Yes    |
+| 29-May |  No  |  No  |  No  |  No  | No     |
+| 30-May |                                    |
