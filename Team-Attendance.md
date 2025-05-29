@@ -70,4 +70,4 @@
 |--------|------|------|------|------|------- |
 | 26-May | Yes  | Yes  |  Yes |  No  | Yes    |
 | 29-May |  No  |  No  |  No  |  No  | No     |
-| 30-May |                                    |
+| 30-May | Yes  | Yes  | Yes  | Yes  | No     |
