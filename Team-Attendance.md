@@ -71,3 +71,7 @@
 | 26-May | Yes  | Yes  |  Yes |  No  | Yes    |
 | 29-May |  No  |  No  |  No  |  No  | No     |
 | 30-May | Yes  | Yes  | Yes  | Yes  | No     |
+| 2-June |                                    |
+| 5-June |  No  | No   |  No  | No   |  No    |
+| 6-June | Yes  | Yes  | Yes  | Yes  | Yes    |
+
