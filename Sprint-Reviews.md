@@ -140,3 +140,24 @@ N/A
 * Productive sprint with lots of useful new features added
 * A couple features that were not completed but they are relatively quick tasks that won't impact the next sprint too badly
 * Staging with all features was deployed later than we would have liked
+
+# Sprint 7
+
+Scrum master: Josh
+
+# Progress:
+* Dark mode improvements and fixes
+* Improved styling on incidents page
+* Hidden agency drop down for hazards and incident page
+* Backend updating to support new address field for incidents
+* Photo attaching upload for incidents
+* Missing colour of Metservice alerts fixed
+* Backend returns created and updated at fields
+
+### User feedback:
+N/A
+
+### General Feedback:
+* Features which were completed, were completed well
+* Fixed some much needed bugs
+* Became a more polished product 
