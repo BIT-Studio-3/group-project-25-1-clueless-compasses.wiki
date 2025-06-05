@@ -98,3 +98,20 @@ Scrum master: Hugo
 ### Changes for next sprint
 * Communcation outside of class still needs improved
 * If a feature is in the same scope, a single member could work on it to save from some unneeded conflicts
+
+Sprint 7
+Scrum master: Josh
+
+### Inspection
+* The work which was completed early in the sprint turned out well
+* Work should be been merged a lot earlier than the night before
+* This leads to merging being done on review day
+* Work is not meant to be completed past 10am Friday which wasn't stuck to
+* Communication still needs a lot of improvement especially out of class
+* Late merging lead to large conflicts 
+
+### Wrong assumptions
+* Work was completed too late in the sprint
+
+### Changes for next sprint
+* Finishing and merging work well before the last day of the sprint
