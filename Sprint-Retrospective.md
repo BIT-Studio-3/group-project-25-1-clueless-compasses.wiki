@@ -99,7 +99,8 @@ Scrum master: Hugo
 * Communcation outside of class still needs improved
 * If a feature is in the same scope, a single member could work on it to save from some unneeded conflicts
 
-Sprint 7
+## Sprint 7
+
 Scrum master: Josh
 
 ### Inspection
